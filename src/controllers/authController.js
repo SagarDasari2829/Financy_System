@@ -1,0 +1,10 @@
+const getCurrentUser = async (req, res) => {
+  res.json({
+    success: true,
+    data: req.user
+  });
+};
+
+module.exports = {
+  getCurrentUser
+};
