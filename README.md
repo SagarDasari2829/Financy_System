@@ -74,6 +74,12 @@ Server base URL:
 http://127.0.0.1:5000
 ```
 
+Live API documentation URL after deployment:
+
+```text
+https://your-deployed-app-url/api-docs
+```
+
 ## Authentication Flow
 
 This project does not use login or JWT.
@@ -96,6 +102,7 @@ x-user-id: 6610abcd1234abcd1234abcd
 | --- | --- | --- |
 | GET | `/` | Public |
 | GET | `/health` | Public |
+| GET | `/api-docs` | Public |
 | POST | `/api/users/bootstrap-admin` | Public |
 | GET | `/api/auth/me` | Logged in user |
 | POST | `/api/users` | Admin |
@@ -186,6 +193,19 @@ Success response:
 
 Important:
 Save the returned `_id`. You will use it as `x-user-id` for protected APIs.
+
+### Live API Documentation
+
+#### `GET /api-docs`
+
+Purpose:
+Opens a browser friendly HTML page that explains all available APIs, access roles, headers, and example requests.
+
+Use this URL in your assignment form after deployment:
+
+```text
+https://your-deployed-app-url/api-docs
+```
 
 ### 4. Current User API
 
